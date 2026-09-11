@@ -14,6 +14,7 @@ with Diagram("Carte reseau de Heuzef - %s" % today.strftime('%d/%m/%Y %H:%M'), s
 		pve = Custom("PVE \n 192.168.0.100", "icons/server.png")
 		switch = Custom("Switch \n 192.168.0.239", "icons/switch.png")
 		backup = Custom("[VM] \n backup \n 192.168.0.102", "icons/borg.png")
+		ai = Custom("[VM] \n ai \n 192.168.0.106", "icons/ai.png")
 		with Cluster("WIFI-ZONE"):
 			wifi = Custom("Wi-Fi \n 192.168.0.200/24", "icons/wifi.png")
 			devices = Custom("Peripheriques \n Range DHCP", "icons/devices.png")
@@ -26,6 +27,7 @@ with Diagram("Carte reseau de Heuzef - %s" % today.strftime('%d/%m/%Y %H:%M'), s
 			vault = Custom("[VM] \n vault.heuzef.com \n 192.168.0.103", "icons/bitwarden.png")
 			budget = Custom("[VM] \n budget.heuzef.com \n 192.168.0.104", "icons/wallos.png")
 			notes = Custom("[VM] \n notes.heuzef.com \n 192.168.0.105", "icons/mindwtr.png")
+			workflow = Custom("[VM] \n workflow.heuzef.com \n 192.168.0.107", "icons/n8n.png")
 			umami = Custom("[VM] \n analytics.heuzef.com \n 192.168.0.122", "icons/umami.png")
 			files = Custom("[VM] files.heuzef.com \n 192.168.0.110", "icons/files.png")
 			www = Custom("[VM] \n heuzef.com \n 192.168.0.122", "icons/web.png")
@@ -41,6 +43,7 @@ with Diagram("Carte reseau de Heuzef - %s" % today.strftime('%d/%m/%Y %H:%M'), s
 	proxy - vault
 	proxy - budget
 	proxy - notes
+	proxy - workflow
 	proxy - umami
 	proxy - files
 	proxy - media
