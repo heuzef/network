@@ -29,6 +29,7 @@ with Diagram("Carte reseau de Heuzef - %s" % today.strftime('%d/%m/%Y %H:%M'), s
 			notes = Custom("[VM] \n notes.heuzef.com \n 192.168.0.105", "icons/mindwtr.png")
 			workflow = Custom("[VM] \n workflow.heuzef.com \n 192.168.0.107", "icons/n8n.png")
 			home = Custom("[VM] \n home.heuzef.com \n 192.168.0.108", "icons/home-assistant.png")
+			library = Custom("[VM] \n library.heuzef.com \n 192.168.0.109", "icons/audiobookshelf.png")
 			umami = Custom("[VM] \n analytics.heuzef.com \n 192.168.0.122", "icons/umami.png")
 			files = Custom("[VM] files.heuzef.com \n 192.168.0.110", "icons/files.png")
 			www = Custom("[VM] \n heuzef.com \n 192.168.0.122", "icons/web.png")
@@ -46,6 +47,7 @@ with Diagram("Carte reseau de Heuzef - %s" % today.strftime('%d/%m/%Y %H:%M'), s
 	proxy - notes
 	proxy - workflow
 	proxy - home
+	proxy - library
 	proxy - umami
 	proxy - files
 	proxy - media
