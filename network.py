@@ -32,7 +32,7 @@ with Diagram("Carte reseau de Heuzef - %s" % today.strftime('%d/%m/%Y %H:%M'), s
 			umami = Custom("[VM] \n analytics.heuzef.com \n 192.168.0.122", "icons/umami.png")
 			files = Custom("[VM] files.heuzef.com \n 192.168.0.110", "icons/files.png")
 			www = Custom("[VM] \n heuzef.com \n 192.168.0.122", "icons/web.png")
-			media = Custom("[VM] media.heuzef.com \n 192.168.0.111", "icons/media-services.png")
+			media = Custom("[VM] media.heuzef.com \n 192.168.0.193", "icons/media-services.png")
 			mk4 = Custom("mk4.heuzef.com \n 192.168.0.204", "icons/prusa.png")
 			lab = Custom("lab.heuzef.com \n 192.168.0.205", "icons/webcam.png")
 			# kaladrius = Custom("kaladrius.fr \n 192.168.0.150", "icons/kaladrius.png")
